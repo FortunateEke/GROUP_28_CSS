@@ -2,7 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: sans-serif;
+    font-family: 'Open Sans', sans-serif;
 }
 body {
     list-style: none;1.6
@@ -24,7 +24,7 @@ input, textarea {
 
 button {
     padding: 12px;
-    background: rosybrown;
+    background:rosybrown ;
     color: white;
     border-radius: 5px;
     cursor: pointer;
